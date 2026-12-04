@@ -65,9 +65,9 @@ We attempted to put as much information into the book without it being overwhelm
 
 We continue to create free visual guides that complement the book and go more in-depth into new and [exciting topics](bonus/):
 
-| [A Visual Guide to Gemma 4](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [A Visual Guide to Multimodal Generation](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) |
-|:---:|:---:|
-| [<img src="bonus/images/gemma-4.png" width="400" alt="A Visual Guide to Gemma 4">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [<img src="bonus/images/multimodal-generation.png" width="400" alt="A Visual Guide to Multimodal Generation">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) |
+| [A Visual Guide to Gemma 4](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [A Visual Guide to Multimodal Generation](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) | [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) |
+|:---:|:---:|:---:|
+| [<img src="bonus/images/gemma-4.png" width="300" alt="A Visual Guide to Gemma 4">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [<img src="bonus/images/multimodal-generation.png" width="300" alt="A Visual Guide to Multimodal Generation">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) | [<img src="bonus/images/agent-harnesses.png" width="300" alt="A Visual Guide to Agent Harnesses">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) |
 
 
 ## A Unique Way of Learning
